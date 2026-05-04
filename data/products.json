@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Rupani Classic Loafers",
+    "price": 2499,
+    "originalPrice": 3999,
+    "image": "https://images.unsplash.com/photo-1614252339475-533eba8cb34e?w=800&q=80",
+    "category": "Men",
+    "slug": "rupani-classic-loafers",
+    "isFeatured": true
+  },
+  {
+    "id": "2",
+    "name": "Everyday Comfort Slippers",
+    "price": 499,
+    "originalPrice": 799,
+    "image": "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=800&q=80",
+    "category": "Daily Wear",
+    "slug": "everyday-comfort-slippers",
+    "isFeatured": true
+  },
+  {
+    "id": "3",
+    "name": "Premium Leather Sandals",
+    "price": 1899,
+    "originalPrice": 2599,
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+    "category": "Premium",
+    "slug": "premium-leather-sandals",
+    "isFeatured": true
+  },
+  {
+    "id": "4",
+    "name": "Women's Elegant Flats",
+    "price": 1299,
+    "originalPrice": 1899,
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80",
+    "category": "Women",
+    "slug": "womens-elegant-flats",
+    "isFeatured": true
+  },
+  {
+    "id": "5",
+    "name": "Sporty Walking Shoes",
+    "price": 2199,
+    "originalPrice": 3499,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    "category": "Men",
+    "slug": "sporty-walking-shoes",
+    "isFeatured": false
+  },
+  {
+    "id": "6",
+    "name": "Casual Strap Sandals",
+    "price": 899,
+    "originalPrice": 1299,
+    "image": "https://images.unsplash.com/photo-1621217088924-d2bd451f28b7?w=800&q=80",
+    "category": "Daily Wear",
+    "slug": "casual-strap-sandals",
+    "isFeatured": false
+  },
+  {
+    "id": "7",
+    "name": "Signature Oxford Shoes",
+    "price": 3299,
+    "originalPrice": 4999,
+    "image": "https://images.unsplash.com/photo-1614252209825-9003dbb4d0eb?w=800&q=80",
+    "category": "Premium",
+    "slug": "signature-oxford-shoes",
+    "isFeatured": false
+  },
+  {
+    "id": "8",
+    "name": "Women's Block Heels",
+    "price": 1799,
+    "originalPrice": 2499,
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80",
+    "category": "Women",
+    "slug": "womens-block-heels",
+    "isFeatured": false
+  }
+]
